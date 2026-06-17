@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: developer-on-duty
+  version: 1.0.0
+  description: AI agent for managing developer on-duty rotation schedule with Slack notifications and shift swap support
+
+assets:
+  - ref: ./assets/developer-on-duty-agent/asset.yaml

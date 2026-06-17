@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What business challenge or problem would you like the agent to solve? Please describe the use case, the users involved, and what a successful outcome looks like for you.",
+    "answer": "Ich brauch eine schichtplanung für unsere developer on duty",
+    "timestamp": "2026-04-23T12:52:39.601Z"
+  },
+  {
+    "question": "A few quick questions to shape the right solution:\n\n1. How many developers are in the rotation pool?\n2. What does \"developer on duty\" actually cover — e.g. incident response, deployment support, customer escalations, or all of the above?\n3. What is the shift cadence — weekly rotations, daily, 24/7 on-call?\n4. Do developers need to be notified (e.g. via Slack) when it is their turn, or swap shifts themselves?\n5. Is there an existing system (Jira, PagerDuty, Confluence, etc.) you'd want the agent to integrate with?",
+    "answer": "whats an rba mapping, dude?",
+    "timestamp": "2026-04-23T12:54:31.519Z"
+  },
+  {
+    "question": "To build the right agent, I need to understand your setup:\n\n1. How many developers rotate through the \"on duty\" role?\n2. What does the on-duty developer actually handle — incidents, deployments, customer issues?\n3. What is the shift rhythm — weekly, daily, or something else?\n4. Should the agent notify developers (e.g. via Slack) and allow shift swaps?\n5. Are there tools you want to integrate with (PagerDuty, Jira, Confluence, calendar)?",
+    "answer": "well continue please.",
+    "timestamp": "2026-04-23T12:56:14.950Z"
+  }
+]

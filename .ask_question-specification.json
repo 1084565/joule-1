@@ -1,0 +1,13 @@
+[
+  {
+    "question": "Configuring agent extensibility. Which extension types should be supported? (Select all that apply)",
+    "answer": "Instructions only",
+    "options": [
+      "Tools + Instructions + Hooks (all)",
+      "Tools + Instructions only",
+      "Tools only",
+      "Instructions only"
+    ],
+    "timestamp": "2026-04-23T13:22:30.996Z"
+  }
+]

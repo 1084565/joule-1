@@ -1,0 +1,12 @@
+[
+  {
+    "question": "Do you have SAP AI Core credentials ready for local development?",
+    "answer": "No, I need help getting all credentials",
+    "options": [
+      "Yes, I have AI Core credentials ready",
+      "I have some credentials but need help finding others",
+      "No, I need help getting all credentials"
+    ],
+    "timestamp": "2026-04-23T14:30:50.706Z"
+  }
+]
